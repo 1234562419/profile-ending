@@ -1,0 +1,88 @@
+{
+  "personal": {
+    "name": "林泽远",
+    "englishName": "Ethan Lin",
+    "age": 15,
+    "title": "初三学生 / 前端开发学习者",
+    "city": "上海",
+    "email": "ethanlin.dev@mail.com"
+  },
+  "bio": "一名专注于 Web 技术与交互体验设计的学生开发者，热衷构建高性能、结构清晰、用户体验优秀的前端项目。",
+  "education": [
+    {
+      "period": "2022–至今",
+      "institution": "上海市实验中学",
+      "field": "信息技术方向"
+    }
+  ],
+  "skills": [
+    {
+      "name": "HTML",
+      "level": 90
+    },
+    {
+      "name": "CSS",
+      "level": 85
+    },
+    {
+      "name": "JavaScript",
+      "level": 75
+    },
+    {
+      "name": "Python",
+      "level": 60
+    },
+    {
+      "name": "UI设计",
+      "level": 70
+    }
+  ],
+  "projects": [
+    {
+      "title": "学习管理系统",
+      "description": "用于规划每日学习任务与进度追踪",
+      "technologies": "HTML CSS JS LocalStorage"
+    },
+    {
+      "title": "在线代码编辑器",
+      "description": "浏览器内实时运行代码工具",
+      "technologies": "JS Sandbox DOM"
+    }
+  ],
+  "social": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/ethanlin",
+      "icon": "github"
+    },
+    {
+      "platform": "邮箱",
+      "url": "mailto:ethanlin.dev@mail.com",
+      "icon": "email"
+    },
+    {
+      "platform": "网站",
+      "url": "https://ethanlin.dev",
+      "icon": "website"
+    }
+  ],
+  "hobbies": [
+    "编程",
+    "UI设计",
+    "阅读技术书籍",
+    "参加编程竞赛",
+    "学习新技术"
+  ],
+  "certificates": [
+    {
+      "name": "HTML/CSS 基础认证",
+      "issuer": "FreeCodeCamp",
+      "year": "2023"
+    },
+    {
+      "name": "JavaScript 算法与数据结构",
+      "issuer": "FreeCodeCamp",
+      "year": "2024"
+    }
+  ]
+}
